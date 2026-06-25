@@ -6,4 +6,4 @@ Section: 1 CPE-C
 Activity Title: Introduction To Python, Git, and GitHub
 
 ##Reflection
-Git helps students manipulate, track, or undo mistakes, while Github is the platform used to store,share and manage Git repositories
+Git helps students manipulate, track, or undo mistakes. While Github is the platform used to store,share and manage Git repositories
